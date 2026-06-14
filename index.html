@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/png" href="icon.png">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FruityUp!</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <video class="background-video" autoplay muted loop playsinline>
+    <source src="apples falling.mp4" type="video/mp4" />
+  </video>
+
+  <div class="overlay"></div>
+
+  <button id="favoriteBtn" class="favorite-btn">What's your favorite fruit?</button>
+
+  <div id="favoriteBox" class="favorite-box">
+    <h3>What's your favorite fruit? or berry?</h3>
+    <input id="favoriteInput" type="text" placeholder="Type here..." />
+    <p id="feedback"></p>
+  </div>
+
+  <header class="hero">
+    <h1>🍎 FruityUp! 🍓</h1>
+    <div class="image-square">
+  <img src="icon.png" alt="Fruit image">
+</div>
+    <p> Healthy Fruits & Berries </p>
+    <p>Explore colorful, tasty, and healthy foods</p>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="search" type="text" placeholder="Search fruits, berries, or colors..." />
+
+      <div class="buttons">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="fruit">Fruits</button>
+        <button data-filter="berry">Berries</button>
+        <button data-filter="green">Green Foods</button>
+        <button data-filter="red">Red Foods</button>
+        <button data-filter="orange">Orange Foods</button>
+        <button data-filter="yellow">Yellow Foods</button>
+        <button data-filter="blue">Blue Foods</button>
+        <button data-filter="purple">Purple Foods</button>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Healthy Foods Gallery</h2>
+      <div id="fruit-container" class="grid"></div>
+    </section>
+  </main>
+
+  <div id="factCards" aria-hidden="true"></div>
+
+  <footer>
+    <p>Eat colorful • Stay healthy • Enjoy nature’s foods</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
